@@ -10,11 +10,11 @@ overrides:
   brace-expansion@>=4.0.0 <5.0.12: '>=5.0.12'
   follow-redirects@<1.16.2: '>=1.16.2'
   glob@>=9.0.0 <14.0.6: '>=14.0.6'
-  http-proxy-middleware@<2.0.12: '>=2.0.12 <3'
   http-proxy-middleware@>=3.0.0 <3.0.11: '>=3.0.11 <4'
   koa@>=3.0.0 <3.1.2: '>=3.1.2'
   minimatch@>=7.0.0 <11.0.8: '>=11.0.8'
   smol-toml@<1.9.0: '>=1.9.0'
+  terser@>=5.0.0 <5.51.3: '>=5.51.3'
   undici@>=7.0.0 <7.30.1: '>=7.30.1'
   uuid@<11.1.1: '>=11.1.1'
   webpack-dev-middleware@<7.4.6: '>=7.4.6'
@@ -9984,12 +9984,6 @@ packages:
       uglify-js:
         optional: true
 
-  terser@5.46.0:
-    resolution:
-      { integrity: sha512-jTwoImyr/QbOWFFso3YoU3ik0jBBDJ6JTOQiy/J2YxVJdZCc+5u7skhNwiOR3FQIygFqVUPHl7qbbxtjW2K3Qg== }
-    engines: { node: '>=10' }
-    hasBin: true
-
   terser@5.51.4:
     resolution:
       { integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw== }
@@ -10461,7 +10455,7 @@ packages:
       sass-embedded: ^1.70.0
       stylus: '>=0.54.8'
       sugarss: ^5.0.0
-      terser: ^5.16.0
+      terser: '>=5.51.3'
       tsx: ^4.8.1
       yaml: ^2.4.2
     peerDependenciesMeta:
@@ -10927,7 +10921,7 @@ snapshots:
       '@angular-devkit/architect': 0.2102.30(chokidar@5.0.0)
       '@angular-devkit/build-webpack': 0.2102.30(chokidar@5.0.0)(webpack-dev-server@5.2.6(webpack@5.112.0(@swc/core@1.15.8(@swc/helpers@0.5.21))(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.23)))(webpack@5.112.0(@swc/core@1.15.8(@swc/helpers@0.5.21))(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.23))
       '@angular-devkit/core': 21.2.30(chokidar@5.0.0)
-      '@angular/build': 21.2.30(f4c3ee96dd1173231b4e38d53beb7005)
+      '@angular/build': 21.2.30(8bb0f0201973c5ecb642e18417cce285)
       '@angular/compiler-cli': 21.2.26(@angular/compiler@21.2.26)(typescript@5.9.3)
       '@babel/core': 7.29.7
       '@babel/generator': 7.29.1
@@ -10969,7 +10963,7 @@ snapshots:
       semver: 7.7.4
       source-map-loader: 5.0.0(webpack@5.112.0(@swc/core@1.15.8(@swc/helpers@0.5.21))(esbuild@0.28.1)(lightningcss@1.33.0)(postcss@8.5.23))
       source-map-support: 0.5.21
-      terser: 5.46.0
+      terser: 5.51.4
       tinyglobby: 0.2.15
       tree-kill: 1.2.2
       tslib: 2.8.1
@@ -11124,6 +11118,63 @@ snapshots:
       '@angular/core': 21.2.26(@angular/compiler@21.2.26)(rxjs@7.8.2)(zone.js@0.16.2)
       tslib: 2.8.1
 
+  '@angular/build@21.2.30(8bb0f0201973c5ecb642e18417cce285)':
+    dependencies:
+      '@ampproject/remapping': 2.3.0
+      '@angular-devkit/architect': 0.2102.30(chokidar@5.0.0)
+      '@angular/compiler': 21.2.26
+      '@angular/compiler-cli': 21.2.26(@angular/compiler@21.2.26)(typescript@5.9.3)
+      '@babel/core': 7.29.7
+      '@babel/helper-annotate-as-pure': 7.27.3
+      '@babel/helper-split-export-declaration': 7.24.7
+      '@inquirer/confirm': 5.1.21(@types/node@20.19.9)
+      '@vitejs/plugin-basic-ssl': 2.1.4(vite@7.3.7(@types/node@20.19.9)(jiti@2.6.1)(less@4.9.0)(lightningcss@1.33.0)(sass-embedded@1.95.1)(sass@1.97.3)(terser@5.51.4)(yaml@2.9.0))
+      beasties: 0.4.1
+      browserslist: 4.28.9
+      esbuild: 0.28.1
+      https-proxy-agent: 7.0.6
+      istanbul-lib-instrument: 6.0.3
+      jsonc-parser: 3.3.1
+      listr2: 9.0.5
+      magic-string: 0.30.21
+      mrmime: 2.0.1
+      parse5-html-rewriting-stream: 8.0.0
+      picomatch: 4.0.4
+      piscina: 5.3.2
+      rolldown: 1.0.0-rc.4(@emnapi/core@1.9.2)(@emnapi/runtime@1.9.2)
+      sass: 1.97.3
+      semver: 7.7.4
+      source-map-support: 0.5.21
+      tinyglobby: 0.2.15
+      tslib: 2.8.1
+      typescript: 5.9.3
+      undici: 7.30.1
+      vite: 7.3.7(@types/node@20.19.9)(jiti@2.6.1)(less@4.9.0)(lightningcss@1.33.0)(sass-embedded@1.95.1)(sass@1.97.3)(terser@5.51.4)(yaml@2.9.0)
+      watchpack: 2.5.1
+    optionalDependencies:
+      '@angular/core': 21.2.26(@angular/compiler@21.2.26)(rxjs@7.8.2)(zone.js@0.16.2)
+      '@angular/platform-browser': 21.2.26(@angular/animations@21.2.26(@angular/core@21.2.26(@angular/compiler@21.2.26)(rxjs@7.8.2)(zone.js@0.16.2)))(@angular/common@21.2.26(@angular/core@21.2.26(@angular/compiler@21.2.26)(rxjs@7.8.2)(zone.js@0.16.2))(rxjs@7.8.2))(@angular/core@21.2.26(@angular/compiler@21.2.26)(rxjs@7.8.2)(zone.js@0.16.2))
+      '@angular/platform-server': 21.2.26(@angular/common@21.2.26(@angular/core@21.2.26(@angular/compiler@21.2.26)(rxjs@7.8.2)(zone.js@0.16.2))(rxjs@7.8.2))(@angular/compiler@21.2.26)(@angular/core@21.2.26(@angular/compiler@21.2.26)(rxjs@7.8.2)(zone.js@0.16.2))(@angular/platform-browser@21.2.26(@angular/animations@21.2.26(@angular/core@21.2.26(@angular/compiler@21.2.26)(rxjs@7.8.2)(zone.js@0.16.2)))(@angular/common@21.2.26(@angular/core@21.2.26(@angular/compiler@21.2.26)(rxjs@7.8.2)(zone.js@0.16.2))(rxjs@7.8.2))(@angular/core@21.2.26(@angular/compiler@21.2.26)(rxjs@7.8.2)(zone.js@0.16.2)))(rxjs@7.8.2)
+      '@angular/ssr': 21.2.30(8c0836992039e4fe42770fe8a32e8fb6)
+      less: 4.9.0
+      lmdb: 3.5.1
+      ng-packagr: 21.2.7(@angular/compiler-cli@21.2.26(@angular/compiler@21.2.26)(typescript@5.9.3))(tslib@2.8.1)(typescript@5.9.3)
+      postcss: 8.5.23
+    transitivePeerDependencies:
+      - '@emnapi/core'
+      - '@emnapi/runtime'
+      - '@types/node'
+      - chokidar
+      - jiti
+      - lightningcss
+      - sass-embedded
+      - stylus
+      - sugarss
+      - supports-color
+      - terser
+      - tsx
+      - yaml
+
   '@angular/build@21.2.30(8de7017ddb1e01e42a6fc2217ae34d65)':
     dependencies:
       '@ampproject/remapping': 2.3.0
@@ -11166,63 +11217,6 @@ snapshots:
       lmdb: 3.5.1
       ng-packagr: 21.2.7(@angular/compiler-cli@21.2.26(@angular/compiler@21.2.26)(typescript@5.9.3))(tslib@2.8.1)(typescript@5.9.3)
       postcss: 8.5.34
-    transitivePeerDependencies:
-      - '@emnapi/core'
-      - '@emnapi/runtime'
-      - '@types/node'
-      - chokidar
-      - jiti
-      - lightningcss
-      - sass-embedded
-      - stylus
-      - sugarss
-      - supports-color
-      - terser
-      - tsx
-      - yaml
-
-  '@angular/build@21.2.30(f4c3ee96dd1173231b4e38d53beb7005)':
-    dependencies:
-      '@ampproject/remapping': 2.3.0
-      '@angular-devkit/architect': 0.2102.30(chokidar@5.0.0)
-      '@angular/compiler': 21.2.26
-      '@angular/compiler-cli': 21.2.26(@angular/compiler@21.2.26)(typescript@5.9.3)
-      '@babel/core': 7.29.7
-      '@babel/helper-annotate-as-pure': 7.27.3
-      '@babel/helper-split-export-declaration': 7.24.7
-      '@inquirer/confirm': 5.1.21(@types/node@20.19.9)
-      '@vitejs/plugin-basic-ssl': 2.1.4(vite@7.3.7(@types/node@20.19.9)(jiti@2.6.1)(less@4.9.0)(lightningcss@1.33.0)(sass-embedded@1.95.1)(sass@1.97.3)(terser@5.51.4)(yaml@2.9.0))
-      beasties: 0.4.1
-      browserslist: 4.28.9
-      esbuild: 0.28.1
-      https-proxy-agent: 7.0.6
-      istanbul-lib-instrument: 6.0.3
-      jsonc-parser: 3.3.1
-      listr2: 9.0.5
-      magic-string: 0.30.21
-      mrmime: 2.0.1
-      parse5-html-rewriting-stream: 8.0.0
-      picomatch: 4.0.4
-      piscina: 5.3.2
-      rolldown: 1.0.0-rc.4(@emnapi/core@1.9.2)(@emnapi/runtime@1.9.2)
-      sass: 1.97.3
-      semver: 7.7.4
-      source-map-support: 0.5.21
-      tinyglobby: 0.2.15
-      tslib: 2.8.1
-      typescript: 5.9.3
-      undici: 7.30.1
-      vite: 7.3.7(@types/node@20.19.9)(jiti@2.6.1)(less@4.9.0)(lightningcss@1.33.0)(sass-embedded@1.95.1)(sass@1.97.3)(terser@5.46.0)(yaml@2.9.0)
-      watchpack: 2.5.1
-    optionalDependencies:
-      '@angular/core': 21.2.26(@angular/compiler@21.2.26)(rxjs@7.8.2)(zone.js@0.16.2)
-      '@angular/platform-browser': 21.2.26(@angular/animations@21.2.26(@angular/core@21.2.26(@angular/compiler@21.2.26)(rxjs@7.8.2)(zone.js@0.16.2)))(@angular/common@21.2.26(@angular/core@21.2.26(@angular/compiler@21.2.26)(rxjs@7.8.2)(zone.js@0.16.2))(rxjs@7.8.2))(@angular/core@21.2.26(@angular/compiler@21.2.26)(rxjs@7.8.2)(zone.js@0.16.2))
-      '@angular/platform-server': 21.2.26(@angular/common@21.2.26(@angular/core@21.2.26(@angular/compiler@21.2.26)(rxjs@7.8.2)(zone.js@0.16.2))(rxjs@7.8.2))(@angular/compiler@21.2.26)(@angular/core@21.2.26(@angular/compiler@21.2.26)(rxjs@7.8.2)(zone.js@0.16.2))(@angular/platform-browser@21.2.26(@angular/animations@21.2.26(@angular/core@21.2.26(@angular/compiler@21.2.26)(rxjs@7.8.2)(zone.js@0.16.2)))(@angular/common@21.2.26(@angular/core@21.2.26(@angular/compiler@21.2.26)(rxjs@7.8.2)(zone.js@0.16.2))(rxjs@7.8.2))(@angular/core@21.2.26(@angular/compiler@21.2.26)(rxjs@7.8.2)(zone.js@0.16.2)))(rxjs@7.8.2)
-      '@angular/ssr': 21.2.30(8c0836992039e4fe42770fe8a32e8fb6)
-      less: 4.9.0
-      lmdb: 3.5.1
-      ng-packagr: 21.2.7(@angular/compiler-cli@21.2.26(@angular/compiler@21.2.26)(typescript@5.9.3))(tslib@2.8.1)(typescript@5.9.3)
-      postcss: 8.5.23
     transitivePeerDependencies:
       - '@emnapi/core'
       - '@emnapi/runtime'
@@ -20460,13 +20454,6 @@ snapshots:
       lightningcss: 1.33.0
       postcss: 8.5.34
 
-  terser@5.46.0:
-    dependencies:
-      '@jridgewell/source-map': 0.3.11
-      acorn: 8.15.0
-      commander: 2.20.3
-      source-map-support: 0.5.21
-
   terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.11
@@ -20874,25 +20861,6 @@ snapshots:
       assert-plus: 1.0.0
       core-util-is: 1.0.2
       extsprintf: 1.3.0
-
-  vite@7.3.7(@types/node@20.19.9)(jiti@2.6.1)(less@4.9.0)(lightningcss@1.33.0)(sass-embedded@1.95.1)(sass@1.97.3)(terser@5.46.0)(yaml@2.9.0):
-    dependencies:
-      esbuild: 0.28.1
-      fdir: 6.5.0(picomatch@4.0.7)
-      picomatch: 4.0.7
-      postcss: 8.5.34
-      rollup: 4.59.0
-      tinyglobby: 0.2.17
-    optionalDependencies:
-      '@types/node': 20.19.9
-      fsevents: 2.3.3
-      jiti: 2.6.1
-      less: 4.9.0
-      lightningcss: 1.33.0
-      sass: 1.97.3
-      sass-embedded: 1.95.1
-      terser: 5.46.0
-      yaml: 2.9.0
 
   vite@7.3.7(@types/node@20.19.9)(jiti@2.6.1)(less@4.9.0)(lightningcss@1.33.0)(sass-embedded@1.95.1)(sass@1.97.3)(terser@5.51.4)(yaml@2.9.0):
     dependencies:
